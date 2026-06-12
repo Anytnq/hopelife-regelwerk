@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hopelife – Fraktionsregelwerk</title>
+  <meta property="og:title" content="Hopelife - Fraktionsregelwerk" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://regelwerk.hopeliferp.net/fraktionsregelwerk" />
+  <meta property="og:description" content="Unser Regelwerk befindet sich in ständiger Bearbeitung. Jeder Bürger auf unserem Server ist verpflichtet, sich auf dem neuesten Stand zu halten." />
+  <link rel="icon" href="../images/Logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header>
+    <div class="nav-inner">
+      <a class="nav-logo" href="../index.html">
+        <img src="../images/Logo.png" alt="Hopelife Logo" />
+        <span>Hopelife</span>
+      </a>
+      <button class="hamburger" aria-label="Menü öffnen" aria-expanded="false" onclick="toggleMenu(this)">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul id="main-nav">
+          <li><a href="../index.html">Startseite</a></li>
+          <li><a href="regelwerk.html">Regelwerk</a></li>
+          <li><a href="ic-regelwerk.html">IC-Regelwerk</a></li>
+          <li><a href="fraktionsregelwerk.html" class="active">Fraktionsregelwerk</a></li>
+          <li><a href="tiercharakter-regelwerk.html">Tiercharakter-Regelwerk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── MAIN ── -->
+  <main class="rw-main">
+
+    <!-- Intro-Banner -->
+    <div class="rw-banner">
+      <img src="../images/Banner.png" alt="Fraktionsregelwerk Banner" />
+    </div>
+
+    <div class="rw-intro">
+      <p>Unser Regelwerk befindet sich in ständiger Bearbeitung.<br />
+      Jeder Bürger auf unserem Server ist verpflichtet, sich auf dem neuesten Stand zu halten.</p>
+      <p class="rw-intro-bold">Das Regelwerk muss stets eingehalten werden!</p>
+    </div>
+
+    <!-- Inhaltsverzeichnis -->
+    <nav class="rw-toc" aria-label="Inhaltsverzeichnis">
+      <h2 class="rw-toc-title">Inhaltsverzeichnis</h2>
+      <ol class="rw-toc-list">
+
+        <li class="rw-toc-chapter">
+          <a href="#voraussetzungen" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">01</span>
+            <span class="rw-toc-label">Voraussetzungen</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#allgemein" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">02</span>
+            <span class="rw-toc-label">Allgemein</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#blood-in-out" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">03</span>
+            <span class="rw-toc-label">Blood In &amp; Blood Out</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#dual-job" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">04</span>
+            <span class="rw-toc-label">Dual-Job-System</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#staatsfraktionen" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">05</span>
+            <span class="rw-toc-label">Staatsfraktionen</span>
+          </a>
+          <ul class="rw-toc-sub">
+            <li><a href="#staatsfraktion-bereitschaft">Bereitschaft</a></li>
+            <li><a href="#staatsfraktion-korruption">Korruptionsregelung</a></li>
+          </ul>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#neutrale-fraktionen" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">06</span>
+            <span class="rw-toc-label">Neutrale Fraktionen</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#bad-fraktionen" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">07</span>
+            <span class="rw-toc-label">Bad Fraktionen</span>
+          </a>
+          <ul class="rw-toc-sub">
+            <li><a href="#bad-allgemein">Allgemein</a></li>
+            <li><a href="#bad-auftreten">Auftreten einer Fraktion</a></li>
+            <li><a href="#bad-forderungen">Forderungen</a></li>
+            <li><a href="#bad-drive-by">Gang-Drive-By</a></li>
+            <li><a href="#bad-aktionen">Geplante Aktionen</a></li>
+            <li><a href="#bad-baseraid">Baseraid</a></li>
+          </ul>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#redzone" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">08</span>
+            <span class="rw-toc-label">Redzone</span>
+          </a>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#routenkampf" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">09</span>
+            <span class="rw-toc-label">Routenkampf</span>
+          </a>
+          <ul class="rw-toc-sub">
+            <li><a href="#routenkampf-voraussetzungen">Voraussetzungen</a></li>
+            <li><a href="#routenkampf-dokumentation">Dokumentation</a></li>
+            <li><a href="#routenkampf-fallenlassen">Fallenlassen einer Route</a></li>
+            <li><a href="#routenkampf-kaempfe">Kämpfe</a></li>
+            <li><a href="#routenkampf-gewinn">Gewinn-Voraussetzungen</a></li>
+            <li><a href="#routenkampf-beschwerden">Beschwerden</a></li>
+          </ul>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#kriegsregelwerk" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">10</span>
+            <span class="rw-toc-label">Kriegsregelwerk</span>
+          </a>
+          <ul class="rw-toc-sub">
+            <li><a href="#krieg-voraussetzungen">Voraussetzungen</a></li>
+            <li><a href="#krieg-erklaerung">Kriegserklärung</a></li>
+            <li><a href="#krieg-waehrend">Während des Krieges</a></li>
+            <li><a href="#krieg-nach">Nach dem Krieg</a></li>
+            <li><a href="#krieg-regelungen">Kriegszustands-Regelungen</a></li>
+          </ul>
+        </li>
+
+        <li class="rw-toc-divider" aria-hidden="true"></li>
+
+        <li class="rw-toc-chapter">
+          <a href="#terrorstatus" class="rw-toc-chapter-link">
+            <span class="rw-toc-num">11</span>
+            <span class="rw-toc-label">Terrorstatus</span>
+          </a>
+        </li>
+
+      </ol>
+    </nav>
+
+    <!-- ══ VORAUSSETZUNGEN ══ -->
+    <section id="voraussetzungen" class="rw-section">
+      <h2 class="rw-chapter-title">Voraussetzungen</h2>
+      <ul class="rw-list rw-list--check">
+        <li>OOC-Mindestalter des 12ers beläuft sich auf 18 Jahre.</li>
+        <li>Um eine Bad-Fraktion eröffnen zu können, braucht man mindestens 10 feste Mitglieder.</li>
+        <li>Mindestens 2 Wochen auf dem Server.</li>
+        <li>Gutes Konzept in Google Docs!</li>
+        <li>Ihr überzeugt uns im RP.</li>
+        <li>Kreativ und Innovativ.</li>
+      </ul>
+    </section>
+
+    <!-- ══ ALLGEMEIN ══ -->
+    <section id="allgemein" class="rw-section">
+      <h2 class="rw-chapter-title">Allgemein</h2>
+      <ol class="rw-list">
+        <li>Fraktionen müssen sich an folgende Mitgliedergrenzen halten:
+          <ol class="rw-list rw-list--alpha">
+            <li>Offizielle Bad-Fraktionen dürfen aus 25 Mitgliedern bestehen.</li>
+            <li>Offizielle neutrale Fraktionen dürfen aus 30 Mitgliedern bestehen.</li>
+            <li>Das PD darf maximal aus 60 Mitgliedern bestehen (Limit von maximal 20 CID-Mitgliedern).</li>
+            <li>Das MD darf maximal aus 60 Mitgliedern bestehen.</li>
+          </ol>
+        </li>
+        <li>Die Übergabe der Führungsebene (12er) oder eine Stürzung des Oberhauptes muss bei der Fraktionsverwaltung angemeldet und genehmigt werden.</li>
+        <li>Meta-Informationen auf dem Fraktions-Discord (z. B. Routeninformationen) sind strengstens verboten und werden sanktioniert. Ausgenommen sind Staatsfraktionen zur Informationsbeschaffung.</li>
+        <li>Sollte eine Fraktion länger als 3 Tage am Stück jeden Tag gegen eine andere Fraktion schießen, muss ein Kriegsvertrag eingereicht werden.</li>
+        <li>Sollte ein Fraktionsfahrzeug gekauft werden, wird dieses erst aus der Fraktionsgarage genommen, nachdem die Fraktion aufgelöst wird. Der Käufer kann dann zwischen zwei Optionen wählen: privater Garage oder Übernahme in eine andere Fraktion.</li>
+        <li>Einer Fraktion ist es nicht gestattet, über 100.000 $ Eintritt zu verlangen.</li>
+      </ol>
+    </section>
+
+    <!-- ══ BLOOD IN & BLOOD OUT ══ -->
+    <section id="blood-in-out" class="rw-section">
+      <h2 class="rw-chapter-title">Blood In &amp; Blood Out</h2>
+      <ol class="rw-list">
+        <li>Jeder Spieler, der einer offiziellen/inoffiziellen Bad-Fraktion beitreten möchte, bekommt einen Blood In.</li>
+        <li>Jeder Spieler, der aus einer offiziellen/inoffiziellen Bad-Fraktion aussteigen muss/möchte, bekommt einen Blood Out. Hierbei gibt es einen Soft Blood Out oder Hard Blood Out.</li>
+        <li><strong>Soft Blood Out:</strong> Der Spieler kauft sich frei (max. 10.000.000 $) und kann sich an die Fraktion erinnern, würde aber interne Informationen nicht weitergeben. <strong>Hard Blood Out:</strong> Der Spieler verlässt die Fraktion durch eine geplante Tötung und verliert alle Erinnerungen an die Fraktion.</li>
+        <li>Es muss einem Spieler klar kommuniziert werden, dass es sich um einen Blood In bzw. Blood Out handelt.</li>
+        <li>Nach einem Blood Out muss der Spieler auf schnellstem Wege aus der Fraktion entlassen werden (nur bei offiziellen Bad-Fraktionen).</li>
+        <li>Kein Spieler darf sich einem Blood Out entziehen, darunter zählt auch, dass die Person, die den Blood Out durchführen will, nicht getötet werden darf.</li>
+        <li>Es ist kein erneuter Blood In notwendig, nachdem die Bad-Fraktion offiziell wird.</li>
+      </ol>
+    </section>
+
+    <!-- ══ DUAL-JOB ══ -->
+    <section id="dual-job" class="rw-section">
+      <h2 class="rw-chapter-title">Dual-Job-System</h2>
+      <ol class="rw-list">
+        <li>Auf unserem Server gibt es ein Dual-Job-System. Man hat die Möglichkeit, einem Job (Staatsfraktion/neutrale Fraktion) sowie einer Bad-Fraktion anzugehören.</li>
+        <li>Wenn man Mitglied einer Bad-Fraktion ist, wird es nicht gestattet, zugleich einem Job bei einer Staatsfraktion nachzugehen.</li>
+        <li>Als Mitglied einer Staatsfraktion ist es nicht gestattet, einer Bad-Fraktion beizutreten, es sei denn, es dient der verdeckten Ermittlung und wurde genehmigt.</li>
+        <li>Wird der 12er einer Fraktion gestürzt oder gewechselt, gilt für den betroffenen 12er eine Leader-Sperre von 4 Wochen. Wird eine Fraktion aufgelöst, gilt diese Sperre für jeden 12er.</li>
+      </ol>
+    </section>
+
+    <!-- ══ STAATSFRAKTIONEN ══ -->
+    <section id="staatsfraktionen" class="rw-section">
+      <h2 class="rw-chapter-title">Staatsfraktionen</h2>
+      <ol class="rw-list">
+        <li>Alle Mitglieder der Staatsfraktionen unterliegen ohne Ausnahme der Korruptionsregelung.</li>
+        <li>Mitglieder einer Staatsfraktion müssen, wenn sie nicht mehr aktiv ihrer Tätigkeit nachgehen, außer Dienst gehen.</li>
+        <li>Jedes Mitglied einer Staatsfraktion ist zu jeder Zeit verpflichtet, seine Dienstnummer herauszugeben.</li>
+        <li>Im Dienst muss die vorgeschriebene Kleidung getragen sowie Dienstfahrzeuge genutzt werden.</li>
+        <li>Dem MD ist es nicht gestattet, Waffen mit sich zu führen und sie zu benutzen. Ausnahme: die Taser-Pistole nach Genehmigung.</li>
+        <li>Geht ein Mitglied außer Dienst, muss es Kleidung und Dienstgegenstände ablegen und darf keine Dienstfahrzeuge mehr benutzen.</li>
+        <li>Illegale Labore dürfen maximal 7× die Woche, jedoch max. 2× am Tag gestürmt werden. Jede Stürmung muss angemeldet und genehmigt werden.</li>
+        <li>Staatsfraktionen dürfen sich nur in Situationen zwischen zwei anderen Fraktionen einmischen, um Leib und Leben von Zivilisten zu schützen.</li>
+        <li>Bei einer Schießerei zwischen Staatsfraktion und Bad-Fraktion benötigt die Staatsfraktion keinen Durchsuchungsbeschluss mehr.</li>
+        <li>Bei einer Kündigung müssen alle Dienstgegenstände abgegeben werden.</li>
+        <li>Jede Staatsfraktion darf maximal zwei Helikopter gleichzeitig benutzen.</li>
+      </ol>
+
+      <div id="staatsfraktion-bereitschaft" class="rw-subsection">
+        <h3 class="rw-section-title">Bereitschaft</h3>
+        <ol class="rw-list">
+          <li>Bestimmte Gruppierungen oder Mitglieder der Staatsfraktionen, denen es genehmigt wurde, dürfen auf Bereitschaft gehen.</li>
+          <li>Diese Bereitschaft sollte nicht abused werden und ist während der Primetime (18:00–22:00) nicht gestattet!</li>
+          <li>Einsätze müssen trotzdem mit den Dienstfahrzeugen angefahren werden und ein Mediziner muss die Person dennoch im MD behandeln.</li>
+        </ol>
+      </div>
+
+      <div id="staatsfraktion-korruption" class="rw-subsection">
+        <h3 class="rw-section-title">Korruptionsregelung</h3>
+        <ol class="rw-list">
+          <li>Jeglicher Handel mit Gegenständen aus den Asservatenkammern bzw. Staatseigentum und jeglichen internen Informationen ist grundsätzlich verboten. Ausnahme: Anmeldung bei der Fraktionsverwaltung.</li>
+          <li>Als Mitglied der Leitungsebene einer Staatsfraktion ist das Betreiben jeglicher Art und Form von Korruption verboten.</li>
+          <li>Auch nach dem Verlassen einer Staatsfraktion dürfen nicht ohne Erlaubnis interne Informationen herausgegeben werden.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ NEUTRALE FRAKTIONEN ══ -->
+    <section id="neutrale-fraktionen" class="rw-section">
+      <h2 class="rw-chapter-title">Neutrale Fraktionen</h2>
+      <ol class="rw-list">
+        <li>Neutrale Fraktionen sind, wie der Name es schon sagt, neutral. Sie dürfen nicht mit Staats- und/oder Bad-Fraktionen zusammen agieren.</li>
+        <li>Neutralen Fraktionen ist es nicht gestattet, eine geplante Aktion durchzuführen.</li>
+        <li>Dem Chef einer neutralen Fraktion steht es frei, ein Hausverbot zu erteilen. Wird dieses nicht eingehalten, ist es der neutralen Fraktion gestattet, sich zu wehren.</li>
+        <li>Neutrale Fraktionen dürfen Geschäfte mit Staats- und/oder Bad-Fraktionen machen.</li>
+        <li>Es gibt die Möglichkeit für Einzelpersonen, ein sogenanntes Kleinunternehmen zu führen. Dies muss von der Fraktionsverwaltung genehmigt werden.</li>
+      </ol>
+    </section>
+
+    <!-- ══ BAD FRAKTIONEN ══ -->
+    <section id="bad-fraktionen" class="rw-section">
+      <h2 class="rw-chapter-title">Bad Fraktionen</h2>
+
+      <div id="bad-allgemein" class="rw-subsection">
+        <h3 class="rw-section-title">Allgemein</h3>
+        <ol class="rw-list">
+          <li>Das gemeinsame Agieren von Fraktionen ist nicht erlaubt.</li>
+          <li>In einer Bad-Fraktion dürfen maximal 7 Mitglieder des HL-Teams sein (ab Supporter).</li>
+          <li>Jede Bad-Fraktion darf jeweils nur eine Drogenroute halten.</li>
+          <li>Sexuelle, narzisstische, rassistische oder ähnliche Diskriminierungen dürfen nicht gesprüht werden.</li>
+          <li>Wenn man im Besitz einer Route ist, hat man dies einer anfragenden Bad-Fraktion klar preiszugeben.</li>
+          <li>Zinken auf einer Route ist nur den Routenbesitzern, eingekauften Einzelpersonen mit Erlaubnis oder bei einem aktiven Routenkampf durch die angreifende Fraktion erlaubt.</li>
+        </ol>
+      </div>
+
+      <div id="bad-auftreten" class="rw-subsection">
+        <h3 class="rw-section-title">Auftreten einer Fraktion</h3>
+        <ol class="rw-list">
+          <li>Das Auftreten einer Fraktion muss ihrem Ruf entsprechen (z. B. lebt eine Gang nicht in einer Villa).</li>
+          <li>Eine Fraktion muss entsprechend ihrem Ruf gekleidet sein. Als offizielle Bad-Fraktion ist es Pflicht, die gleiche Maske zu tragen sowie ein zusätzliches Kleidungsstück in entsprechender Farbe.</li>
+          <li>Fahrzeuge müssen in der jeweiligen Fraktionsfarbe lackiert sein.</li>
+          <li>Die zur Fraktion zugehörige Farbe der Maske, Kleidung und Fahrzeuge muss bei der Fraktionsverwaltung hinterlegt sein.</li>
+        </ol>
+      </div>
+
+      <div id="bad-forderungen" class="rw-subsection">
+        <h3 class="rw-section-title">Forderungen</h3>
+        <ol class="rw-list">
+          <li>Forderungen müssen realistisch bleiben und dürfen einen Höchstbetrag von 20 Millionen Dollar nicht überschreiten.</li>
+          <li>Forderungen dürfen mit einem RP-Hintergrund gestellt werden. Die Höhe sollte dabei im Verhältnis zum RP-Anlass stehen.</li>
+          <li>Wenn der unterlegenden Partei nach einer Auseinandersetzung Items abgenommen wurden, dürfen keine zusätzlichen materiellen Forderungen gestellt werden.</li>
+          <li>Eine Person, der bereits Items abgenommen wurden, darf nicht getötet werden – es sei denn, das RP rechtfertigt es.</li>
+        </ol>
+      </div>
+
+      <div id="bad-drive-by" class="rw-subsection">
+        <h3 class="rw-section-title">Gang-Drive-By</h3>
+        <ol class="rw-list">
+          <li>Ein Gang-Drive-By ist mit triftigem RP-Hintergrund erlaubt. Dabei darf nicht gezielt getötet werden – das Schießen dient ausschließlich dem Setzen eines Statements. Kollateralschäden sind zu vermeiden.</li>
+        </ol>
+      </div>
+
+      <div id="bad-aktionen" class="rw-subsection">
+        <h3 class="rw-section-title">Geplante Aktionen</h3>
+        <ol class="rw-list">
+          <li>Bei geplanten Aktionen darf maximal ein Fraktionshelikopter verwendet werden.</li>
+          <li>Fraktionen ist es nicht gestattet, das MLO während einer Schießerei zu verschließen.</li>
+          <li>Es ist verboten, sich nur für Kämpfe oder geplante Aktionen einstellen zu lassen.</li>
+        </ol>
+      </div>
+
+      <div id="bad-baseraid" class="rw-subsection">
+        <h3 class="rw-section-title">Baseraid</h3>
+        <ol class="rw-list">
+          <li>Sollte es zu einem Base-Raid kommen, darf das MLO nicht mehr betreten werden – weder von der angreifenden noch von der verteidigenden Fraktion.</li>
+          <li>Konflikte zwischen Bad-Fraktionen müssen zuerst verbal geklärt werden. Folgende Beispiele gelten als legitim für einen Base-Raid:
+            <ol class="rw-list rw-list--alpha">
+              <li>Nicht Bezahlen einer Forderung.</li>
+              <li>Die Einnahme der Route (siehe Routenkampf).</li>
+              <li>Das mehrmalige Zinken der Fraktion oder deren Mitglieder.</li>
+            </ol>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ REDZONE ══ -->
+    <section id="redzone" class="rw-section">
+      <h2 class="rw-chapter-title">Redzone</h2>
+
+      <h3 class="rw-section-title">Allgemein</h3>
+      <ol class="rw-list">
+        <li>Die Redzone ist von 18:00 Uhr bis 00:00 Uhr aktiv und darf nur von Mitgliedern einer Bad-Fraktion betreten werden.</li>
+        <li>Innerhalb der Redzone ist das Verschicken von Dispatches verboten.</li>
+        <li>Das Hinaustragen von Leichen ist verboten. Wer in der Redzone stirbt, muss dort ausbluten.</li>
+        <li>Es dürfen keine Kooperationen wie z. B. freien Abzug eingegangen werden.</li>
+        <li>Es dürfen maximal 7 Personen einer Fraktion täglich in der Redzone agieren. Diese müssen die Redzone gemeinsam betreten.</li>
+        <li>Jedes Mitglied darf nur einmal täglich in die Redzone. Verlässt ein Spieler die Redzone, darf er erst am darauffolgenden Tag wieder eintreten.</li>
+        <li>Das Abcampen der Redzone ist verboten.</li>
+        <li>Personen innerhalb der Redzone dürfen nur mit Personen innerhalb der Redzone kommunizieren.</li>
+        <li>Durch die Redzone dürfen keine RP-Stränge entstehen oder fortgeführt werden.</li>
+        <li>Die Redzone darf spätestens eine halbe Stunde vor Schließung betreten werden.</li>
+      </ol>
+
+      <h3 class="rw-section-title" style="margin-top:28px;">Regelausnahmen in der Redzone</h3>
+      <ol class="rw-list">
+        <li>In der Redzone gilt Kill on Sight – das Schießen auf andere Fraktionen ohne RP-Hintergrund ist erlaubt!</li>
+        <li>In der Redzone ist es erlaubt, bewusstlose Personen zu durchsuchen und zu bestehlen.</li>
+        <li>Das Klauen aus einem Kofferraum ohne RP-Hintergrund ist erlaubt.</li>
+        <li>Eine Fraktion ist nicht an ihre Kleiderordnung gebunden, muss aber klar erkennbar sein.</li>
+        <li>Personen dürfen bewusst per Drive-By getötet oder mit dem Auto überfahren werden.</li>
+        <li>Für all diese Regelausnahmen wird es keinen Support geben! Alle übrigen Regeln behalten ihre Gültigkeit!</li>
+      </ol>
+    </section>
+
+    <!-- ══ ROUTENKAMPF ══ -->
+    <section id="routenkampf" class="rw-section">
+      <h2 class="rw-chapter-title">Routenkampf</h2>
+
+      <div id="routenkampf-voraussetzungen" class="rw-subsection">
+        <h3 class="rw-section-title">Voraussetzungen</h3>
+        <ol class="rw-list">
+          <li>Nur eine offizielle Bad-Fraktion darf einen Routenkampf beginnen.</li>
+          <li>Die geforderte Route darf in den letzten 14 Tagen nicht in einen Routenkampf verwickelt gewesen sein.</li>
+          <li>Nach dem eine Route gefordert wurde, darf diese nicht mehr an eine andere Partei übergeben werden.</li>
+          <li>Die Fraktion, die die Route fordert, darf nicht im Besitz einer Route sein oder sich bereits in einem anderen Routenkampf befinden.</li>
+          <li>Es dürfen nur die illegalen Drogenrouten (außerhalb der Redzone) in Besitz genommen und gefordert werden: Weed, Kokain, Methamphetamin, Munition, Waffenteile.</li>
+          <li>Ein Routenkampf muss zwischen den Leaderschaften klar kommuniziert werden.</li>
+          <li>Jeder Routenkampf muss zwingend von jeder Partei aufgezeichnet werden.</li>
+          <li>Wurde der gesamte Routenkampf von der fordernden Partei verloren, muss eine Strafzahlung von 15 Mio. an die aktuellen Besitzer gezahlt werden.</li>
+          <li>Bei einer Schenkung der Route verliert diese ihren Schutzstatus.</li>
+        </ol>
+      </div>
+
+      <div id="routenkampf-dokumentation" class="rw-subsection">
+        <h3 class="rw-section-title">Dokumentation</h3>
+        <ol class="rw-list">
+          <li>Wenn eine Route gefordert wird, muss die fordernde Fraktion ein Fraktionsticket eröffnen mit: der geforderten Route, Datum &amp; Uhrzeit der Forderung und den Ergebnissen der Fights.</li>
+          <li>Wenn eine Route verschenkt wird, muss der aktuelle Routenbesitzer ein Fraktionsticket eröffnen mit: welche Route verschenkt wird und an wen.</li>
+          <li>Wenn eine Route fallengelassen wird, muss ein Fraktionsticket mit Angabe von Grund eröffnet werden.</li>
+        </ol>
+      </div>
+
+      <div id="routenkampf-fallenlassen" class="rw-subsection">
+        <h3 class="rw-section-title">Fallenlassen einer Route</h3>
+        <ol class="rw-list">
+          <li>Eine Fraktion darf die Route freiwillig aufgeben, indem sie sie offiziell fallen lässt.</li>
+          <li>Nach dem Fallenlassen darf die Fraktion frühestens nach einer Sperrfrist von 5 Tagen erneut eine Route fordern.</li>
+          <li>Die Sperrfrist beginnt am Tag, an dem die Route offiziell aufgegeben wurde.</li>
+          <li>Wenn die fallengelassene Route von mehreren Fraktionen beansprucht wird, entscheidet ein Routenfight.</li>
+        </ol>
+      </div>
+
+      <div id="routenkampf-kaempfe" class="rw-subsection">
+        <h3 class="rw-section-title">Kämpfe</h3>
+        <ol class="rw-list">
+          <li>Ein Kampf darf erst nach 12 Stunden oder am nächsten Tag stattfinden. Zwischen den Kämpfen müssen mindestens 2 Stunden liegen.</li>
+          <li>Ein Kampf gilt erst, wenn 6 Personen aktiv an der Schießerei beteiligt sind.</li>
+          <li>Das Stellen der Forderung zählt nicht als erster Kampf.</li>
+          <li>Eine Schießerei zählt nur als Routenkampf, wenn dies ein abgesprochener Streetfight ist.</li>
+          <li>Die angreifende Partei darf den ersten Fight bestimmen, danach immer abwechselnd.</li>
+        </ol>
+        <p class="rw-prose"><strong>Streetfight:</strong> Ein Streetfight ist ein angekündigter, abgemachter Fight der Leader zu einem ausgemachten Zeitpunkt und Standort. Beide Fraktionen müssen mit ihren Fraktionsfahrzeugen agieren. Heli und Marksman sind verboten.</p>
+      </div>
+
+      <div id="routenkampf-gewinn" class="rw-subsection">
+        <h3 class="rw-section-title">Gewinn-Voraussetzungen / Bewertung</h3>
+        <ol class="rw-list">
+          <li>Nach einem Kampf müssen die Parteien untereinander ausmachen, wer gewonnen hat. Andernfalls kann eine Jury hinzugezogen werden.</li>
+          <li>Einen Punkt kann man erlangen durch:
+            <ol class="rw-list rw-list--alpha">
+              <li><strong>Last Man Standing:</strong> Die Partei, die am Ende steht, hat gewonnen.</li>
+              <li><strong>Chicken-Run:</strong> Wenn verbliebene Mitglieder der Gegenpartei sich vom Kampfgeschehen entfernen, gewinnt die verbliebene Partei.</li>
+              <li><strong>Out of Time:</strong> Wenn 15 Minuten kein Schuss fällt, gewinnt die Partei mit den meisten noch stehenden Mitgliedern.</li>
+              <li><strong>Breaking the Rules:</strong> Wenn Regelbrüche zu einem Sieg geführt haben, wird der Punkt an die Verliererseite vergeben.</li>
+            </ol>
+          </li>
+          <li>Wenn eine Partei zwei Punkte erhalten hat, ist der Routenkampf gewonnen. Die Route muss unverzüglich übergeben werden. Die verlierende Partei erhält eine Sperrfrist von 14 Tagen.</li>
+        </ol>
+      </div>
+
+      <div id="routenkampf-beschwerden" class="rw-subsection">
+        <h3 class="rw-section-title">Beschwerden</h3>
+        <ol class="rw-list">
+          <li>Beschwerden können innerhalb von 2 Stunden nach einem Kampf als Ticket auf dem Fraktions-Discord eingereicht werden.</li>
+          <li>Bei einer Beschwerde gilt ein Waffenstillstand. Beide Parteien haben 12 Stunden Zeit, Clips einzureichen.</li>
+          <li>Reicht eine Partei eine Beschwerde nur zum Zeitschinden ein, erhält diese einen Fraktions-Warn und der Kampf wird der Gegenpartei zugesprochen.</li>
+          <li>Die Jury sichtet das Material und fällt ein endgültiges Urteil.</li>
+          <li>Die Jury handelt unparteiisch. Verbale Ausschreitungen gegenüber der Jury werden sanktioniert.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ KRIEGSREGELWERK ══ -->
+    <section id="kriegsregelwerk" class="rw-section">
+      <h2 class="rw-chapter-title">Kriegsregelwerk</h2>
+
+      <div id="krieg-voraussetzungen" class="rw-subsection">
+        <h3 class="rw-section-title">Voraussetzungen</h3>
+        <ol class="rw-list">
+          <li>Ein Kriegsvertrag darf nur als letzter Ausweg und aus einem triftigen RP-Hintergrund genutzt werden.</li>
+          <li>Ein Kriegsvertrag zieht einen längeren RP-Strang mit sich.</li>
+          <li>Beispiele für einen Kriegsvertrag: Niederlage nach einem Routenkampf, über Wochen stattfindender Streit, drei Tage andauernde Schießerei zweier Fraktionen.</li>
+          <li>Es obliegt der Frakverwaltung, einen Kriegsvertrag anzunehmen, abzulehnen oder vorzeitig zu beenden.</li>
+        </ol>
+      </div>
+
+      <div id="krieg-erklaerung" class="rw-subsection">
+        <h3 class="rw-section-title">Kriegserklärung (Bad Fraktion vs. Bad Fraktion)</h3>
+        <ol class="rw-list">
+          <li>Nur der 12er oder dessen Stellvertreter dürfen einen Kriegsvertrag im Fraktionsdiscord einreichen.</li>
+          <li>Nach dem Gespräch dürfen beide Parteien bis zum Kriegsbeginn nicht gegeneinander agieren.</li>
+          <li>Ein Kriegsvertrag gilt erst als besiegelt, wenn beide Parteien sich auf Rahmenbedingungen geeinigt haben.</li>
+          <li>Wird der Kriegsvertrag genehmigt, beginnt der Kriegszustand um 18:00 Uhr des darauffolgenden Tages. Die maximale Vorbereitungszeit beträgt 2 Tage.</li>
+          <li>Nur die Fraktionsverwaltung darf den Kriegsvertrag ablehnen.</li>
+          <li>Die Forderung im Kriegsvertrag darf nicht mehr als 5 Millionen betragen.</li>
+        </ol>
+      </div>
+
+      <div id="krieg-waehrend" class="rw-subsection">
+        <h3 class="rw-section-title">Während des Krieges</h3>
+        <ol class="rw-list">
+          <li>Für die Dauer des Krieges herrscht eine stetige Aufnahmepflicht.</li>
+          <li>Der Kriegszustand dauert 7 Tage.</li>
+          <li>Die Fraktionsverwaltung behält sich das Recht vor, einen Krieg als unentschieden zu werten.</li>
+          <li>Kann eine Partei den Krieg nicht mehr fortführen, wird sie als Verlierer deklariert.</li>
+        </ol>
+      </div>
+
+      <div id="krieg-nach" class="rw-subsection">
+        <h3 class="rw-section-title">Nach dem Krieg</h3>
+        <ol class="rw-list">
+          <li>Der Verlierer muss die im Kriegsvertrag vereinbarte Forderung binnen 48 h bezahlen.</li>
+          <li>Bei Nichtbezahlung verdoppelt sich die Forderung. Bei Nichtbezahlung über eine Woche wird die Fraktion administrativ geschlossen.</li>
+        </ol>
+      </div>
+
+      <div id="krieg-regelungen" class="rw-subsection">
+        <h3 class="rw-section-title">Kriegszustands-Regelungen</h3>
+        <ol class="rw-list">
+          <li>Während des Krieges ist es nicht erlaubt, neue Mitglieder aufzunehmen.</li>
+          <li>Eine Belagerung kann als Base-Raid gezählt werden, wenn die gegnerische Partei länger als 15 Minuten die Base abcampt.</li>
+          <li>Im Kriegsvertrag wird ausgemacht, wie häufig am Tag ein Base-Raid stattfinden darf.</li>
+          <li>Beide Fraktionen dürfen niemals ihr Kriegs-Outfit ausziehen (Ausnahme: Server-Tätigkeiten wie Guide, Support).</li>
+          <li>Beide Fraktionen dürfen ausschließlich Fraktionsfahrzeuge benutzen.</li>
+          <li>Nach einem Kampf bekommt die Verliererpartei 30 Minuten Erholungszeit.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ══ TERRORSTATUS ══ -->
+    <section id="terrorstatus" class="rw-section">
+      <h2 class="rw-chapter-title">Terrorstatus</h2>
+      <ol class="rw-list">
+        <li>Ein Terror-Status darf nur in Absprache mit der Fraktionsverwaltung ausgerufen werden.</li>
+        <li>Die Staatsfraktionen dürfen nur einmal pro Tag eine Razzia ohne Durchsuchungsbeschluss durchführen.</li>
+        <li>Nur Personen auf der Mitgliederliste des Antrags können einmal pro Tag 30 obligatorische Hafteinheiten erhalten.</li>
+        <li>Personen mit einem Terror-Status müssen diesen realistisch ausspielen – sie müssen untertauchen und dürfen keinen Aggressor darstellen.</li>
+        <li>Ein Terror-Status wird 3 Tage lang nach der Genehmigung ausgespielt.</li>
+        <li>Bei einem Terror-Status steht das RP im Vordergrund.</li>
+        <li>Die bisherigen Regeln im Regelwerk bleiben bestehen.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-copy">Hopelife © 2023</span>
+      <div class="footer-logo">
+        <img src="../images/Logo.png" alt="Hopelife Footer Logo" />
+      </div>
+      <a class="footer-discord" href="http://discord.gg/hopelife" target="_blank" rel="noopener">
+        discord.gg/hopelife
+      </a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
